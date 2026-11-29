@@ -1,6 +1,6 @@
 {
-  "report_date": "2026-11-27",
-  "report_date_raw": "27 Nov 2026",
+  "report_date": "2026-11-28",
+  "report_date_raw": "28 Nov 2026",
   "epid_year": 2026,
   "epid_week": 47,
   "epid_week_label": "ME 47/2026 (22/11 - 28/11)",
@@ -8,74 +8,74 @@
   "epid_week_end": "2026-11-28",
   "cumulative_start_date": "2023-12-31",
   "cumulative_start_raw": "31 DEC 2023",
-  "cumulative_end_date": "2026-11-27",
-  "cumulative_end_raw": "27 Nov 2026",
-  "scraped_at": "2026-11-28T15:39:05.922072+08:00",
+  "cumulative_end_date": "2026-11-28",
+  "cumulative_end_raw": "28 Nov 2026",
+  "scraped_at": "2026-11-29T15:15:22.678137+08:00",
   "states": [
     {
       "state": "SELANGOR",
-      "daily_cases": 122,
-      "cumulative_cases": 36132
+      "daily_cases": 117,
+      "cumulative_cases": 36249
     },
     {
       "state": "JOHOR",
-      "daily_cases": 76,
-      "cumulative_cases": 14332
+      "daily_cases": 59,
+      "cumulative_cases": 14391
     },
     {
       "state": "WILAYAH PERSEKUTUAN",
-      "daily_cases": 46,
-      "cumulative_cases": 14299
+      "daily_cases": 45,
+      "cumulative_cases": 14344
     },
     {
       "state": "NEGERI SEMBILAN",
-      "daily_cases": 39,
-      "cumulative_cases": 5823
+      "daily_cases": 30,
+      "cumulative_cases": 5853
     },
     {
       "state": "SABAH",
-      "daily_cases": 11,
-      "cumulative_cases": 5066
+      "daily_cases": 6,
+      "cumulative_cases": 5072
     },
     {
       "state": "PERAK",
-      "daily_cases": 13,
-      "cumulative_cases": 2793
+      "daily_cases": 7,
+      "cumulative_cases": 2800
     },
     {
       "state": "KELANTAN",
-      "daily_cases": 1,
-      "cumulative_cases": 2028
+      "daily_cases": 2,
+      "cumulative_cases": 2030
     },
     {
       "state": "PULAU PINANG",
-      "daily_cases": 14,
-      "cumulative_cases": 1533
+      "daily_cases": 8,
+      "cumulative_cases": 1541
     },
     {
       "state": "SARAWAK",
-      "daily_cases": 15,
-      "cumulative_cases": 1155
+      "daily_cases": 13,
+      "cumulative_cases": 1168
     },
     {
       "state": "PAHANG",
-      "daily_cases": 6,
-      "cumulative_cases": 1062
+      "daily_cases": 1,
+      "cumulative_cases": 1063
     },
     {
       "state": "KEDAH",
       "daily_cases": 1,
-      "cumulative_cases": 820
+      "cumulative_cases": 821
     },
     {
       "state": "MELAKA",
-      "daily_cases": 4,
-      "cumulative_cases": 757
+      "daily_cases": 6,
+      "cumulative_cases": 763
     },
     {
       "state": "TERENGGANU",
-      "daily_cases": 5,
-      "cumulative_cases": 742
+      "daily_cases": 3,
+      "cumulative_cases": 745
     },
     {
       "state": "PERLIS",
@@ -90,7 +90,7 @@
   ],
   "total": {
     "state": "MALAYSIA",
-    "daily_cases": 353,
-    "cumulative_cases": 86762
+    "daily_cases": 298,
+    "cumulative_cases": 87060
   }
 }
