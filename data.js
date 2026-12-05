@@ -1,7 +1,7 @@
 window.IDENGUE_DATA = {
   "latest": {
-    "report_date": "2026-12-03",
-    "report_date_raw": "03 Dec 2026",
+    "report_date": "2026-12-04",
+    "report_date_raw": "04 Dec 2026",
     "epid_year": 2026,
     "epid_week": 48,
     "epid_week_label": "ME 48/2026 (29/11 - 05/12)",
@@ -9,74 +9,74 @@ window.IDENGUE_DATA = {
     "epid_week_end": "2026-12-05",
     "cumulative_start_date": "2023-12-31",
     "cumulative_start_raw": "31 DEC 2023",
-    "cumulative_end_date": "2026-12-03",
-    "cumulative_end_raw": "03 Dec 2026",
-    "scraped_at": "2026-12-04T22:00:03.769826+08:00",
+    "cumulative_end_date": "2026-12-04",
+    "cumulative_end_raw": "04 Dec 2026",
+    "scraped_at": "2026-12-05T15:35:19.709034+08:00",
     "states": [
       {
         "state": "SELANGOR",
-        "daily_cases": 139,
-        "cumulative_cases": 36959
+        "daily_cases": 154,
+        "cumulative_cases": 37113
       },
       {
         "state": "JOHOR",
-        "daily_cases": 76,
-        "cumulative_cases": 14770
+        "daily_cases": 79,
+        "cumulative_cases": 14849
       },
       {
         "state": "WILAYAH PERSEKUTUAN",
-        "daily_cases": 41,
-        "cumulative_cases": 14565
+        "daily_cases": 54,
+        "cumulative_cases": 14619
       },
       {
         "state": "NEGERI SEMBILAN",
-        "daily_cases": 38,
-        "cumulative_cases": 6012
+        "daily_cases": 37,
+        "cumulative_cases": 6049
       },
       {
         "state": "SABAH",
-        "daily_cases": 9,
-        "cumulative_cases": 5132
+        "daily_cases": 20,
+        "cumulative_cases": 5152
       },
       {
         "state": "PERAK",
-        "daily_cases": 12,
-        "cumulative_cases": 2842
+        "daily_cases": 16,
+        "cumulative_cases": 2858
       },
       {
         "state": "KELANTAN",
-        "daily_cases": 0,
-        "cumulative_cases": 2043
+        "daily_cases": 5,
+        "cumulative_cases": 2048
       },
       {
         "state": "PULAU PINANG",
         "daily_cases": 8,
-        "cumulative_cases": 1581
+        "cumulative_cases": 1589
       },
       {
         "state": "SARAWAK",
-        "daily_cases": 12,
-        "cumulative_cases": 1224
+        "daily_cases": 13,
+        "cumulative_cases": 1237
       },
       {
         "state": "PAHANG",
-        "daily_cases": 3,
-        "cumulative_cases": 1086
+        "daily_cases": 7,
+        "cumulative_cases": 1093
       },
       {
         "state": "KEDAH",
-        "daily_cases": 5,
+        "daily_cases": 0,
         "cumulative_cases": 836
       },
       {
         "state": "MELAKA",
-        "daily_cases": 2,
-        "cumulative_cases": 774
+        "daily_cases": 5,
+        "cumulative_cases": 779
       },
       {
         "state": "TERENGGANU",
-        "daily_cases": 1,
-        "cumulative_cases": 752
+        "daily_cases": 2,
+        "cumulative_cases": 754
       },
       {
         "state": "PERLIS",
@@ -91,8 +91,8 @@ window.IDENGUE_DATA = {
     ],
     "total": {
       "state": "MALAYSIA",
-      "daily_cases": 346,
-      "cumulative_cases": 88796
+      "daily_cases": 400,
+      "cumulative_cases": 89196
     }
   },
   "dates": [
@@ -190,7 +190,8 @@ window.IDENGUE_DATA = {
     "2026-11-30",
     "2026-12-01",
     "2026-12-02",
-    "2026-12-03"
+    "2026-12-03",
+    "2026-12-04"
   ],
   "daily_matrix": {
     "2026-08-31": {
@@ -1902,6 +1903,24 @@ window.IDENGUE_DATA = {
       "PERLIS": 0,
       "WILAYAH PERSEKUTUAN LABUAN": 0,
       "MALAYSIA": 346
+    },
+    "2026-12-04": {
+      "SELANGOR": 154,
+      "JOHOR": 79,
+      "WILAYAH PERSEKUTUAN": 54,
+      "NEGERI SEMBILAN": 37,
+      "SABAH": 20,
+      "PERAK": 16,
+      "KELANTAN": 5,
+      "PULAU PINANG": 8,
+      "SARAWAK": 13,
+      "PAHANG": 7,
+      "KEDAH": 0,
+      "MELAKA": 5,
+      "TERENGGANU": 2,
+      "PERLIS": 0,
+      "WILAYAH PERSEKUTUAN LABUAN": 0,
+      "MALAYSIA": 400
     }
   },
   "history_by_date": {
@@ -10549,6 +10568,97 @@ window.IDENGUE_DATA = {
         "daily_cases": 346,
         "cumulative_cases": 88796
       }
+    },
+    "2026-12-04": {
+      "report_date": "2026-12-04",
+      "epid_year": 2026,
+      "epid_week": 48,
+      "epid_week_label": "ME 48/2026 (29/11 - 05/12)",
+      "cumulative_start_date": "2023-12-31",
+      "cumulative_end_date": "2026-12-04",
+      "scraped_at": "2026-12-05T15:35:19.709034+08:00",
+      "states": [
+        {
+          "state": "SELANGOR",
+          "daily_cases": 154,
+          "cumulative_cases": 37113
+        },
+        {
+          "state": "JOHOR",
+          "daily_cases": 79,
+          "cumulative_cases": 14849
+        },
+        {
+          "state": "WILAYAH PERSEKUTUAN",
+          "daily_cases": 54,
+          "cumulative_cases": 14619
+        },
+        {
+          "state": "NEGERI SEMBILAN",
+          "daily_cases": 37,
+          "cumulative_cases": 6049
+        },
+        {
+          "state": "SABAH",
+          "daily_cases": 20,
+          "cumulative_cases": 5152
+        },
+        {
+          "state": "PERAK",
+          "daily_cases": 16,
+          "cumulative_cases": 2858
+        },
+        {
+          "state": "KELANTAN",
+          "daily_cases": 5,
+          "cumulative_cases": 2048
+        },
+        {
+          "state": "PULAU PINANG",
+          "daily_cases": 8,
+          "cumulative_cases": 1589
+        },
+        {
+          "state": "SARAWAK",
+          "daily_cases": 13,
+          "cumulative_cases": 1237
+        },
+        {
+          "state": "PAHANG",
+          "daily_cases": 7,
+          "cumulative_cases": 1093
+        },
+        {
+          "state": "KEDAH",
+          "daily_cases": 0,
+          "cumulative_cases": 836
+        },
+        {
+          "state": "MELAKA",
+          "daily_cases": 5,
+          "cumulative_cases": 779
+        },
+        {
+          "state": "TERENGGANU",
+          "daily_cases": 2,
+          "cumulative_cases": 754
+        },
+        {
+          "state": "PERLIS",
+          "daily_cases": 0,
+          "cumulative_cases": 199
+        },
+        {
+          "state": "WILAYAH PERSEKUTUAN LABUAN",
+          "daily_cases": 0,
+          "cumulative_cases": 21
+        }
+      ],
+      "total": {
+        "state": "MALAYSIA",
+        "daily_cases": 400,
+        "cumulative_cases": 89196
+      }
     }
   },
   "weeks": [
@@ -10885,22 +10995,22 @@ window.IDENGUE_DATA = {
       "year": "2026",
       "week": "48",
       "states": {
-        "SELANGOR": 710,
-        "JOHOR": 379,
-        "WILAYAH PERSEKUTUAN": 221,
-        "NEGERI SEMBILAN": 159,
-        "SABAH": 60,
-        "PERAK": 42,
-        "KELANTAN": 13,
-        "PULAU PINANG": 40,
-        "SARAWAK": 56,
-        "PAHANG": 23,
+        "SELANGOR": 864,
+        "JOHOR": 458,
+        "WILAYAH PERSEKUTUAN": 275,
+        "NEGERI SEMBILAN": 196,
+        "SABAH": 80,
+        "PERAK": 58,
+        "KELANTAN": 18,
+        "PULAU PINANG": 48,
+        "SARAWAK": 69,
+        "PAHANG": 30,
         "KEDAH": 15,
-        "MELAKA": 11,
-        "TERENGGANU": 7,
+        "MELAKA": 16,
+        "TERENGGANU": 9,
         "PERLIS": 0,
         "WILAYAH PERSEKUTUAN LABUAN": 0,
-        "MALAYSIA": 1736
+        "MALAYSIA": 2136
       },
       "totals": {}
     }
