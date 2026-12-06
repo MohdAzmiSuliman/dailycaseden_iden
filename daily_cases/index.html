@@ -1,0 +1,448 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaysia Dengue Count Dashboard</title>
+  <meta name="description" content="Malaysia Dengue Count Dashboard - Bilangan Kes Harian & Mingguan Mengikut Minggu Epidemiologi (ME), bersumberkan data iDengue (MYSA / CPRC KKM)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <!-- Cache Control to prevent stale data on GitHub Pages -->
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <link rel="stylesheet" href="../shared/style.css?v=20261206_modular" />
+  <!-- Immediate Theme & Language Initialization -->
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('idengue_theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      const savedLang = localStorage.getItem('idengue_lang') || 'ms';
+      document.documentElement.setAttribute('data-lang', savedLang);
+    })();
+  </script>
+  <!-- Chart.js for interactive visualizations -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="brand-area">
+          <div class="brand-icon">🦟</div>
+          <div class="brand-text-container">
+            <nav class="subproject-nav" aria-label="Dashboard Modules">
+              <a href="../daily_cases/" class="subproject-nav-link active" id="nav-daily-cases">📊 Kes Harian</a>
+              <a href="../hotspot/" class="subproject-nav-link" id="nav-hotspot">🔥 Lokaliti Hotspot</a>
+            </nav>
+            <div class="badge-row">
+              <span class="live-pill"><span class="pulse-dot"></span> <span id="lbl-live-badge">LIVE SURVEILLANCE</span></span>
+              <a href="https://idengue.mysa.gov.my/" target="_blank" rel="noopener noreferrer" class="source-tag source-link" id="lbl-source-link">
+                Source: iDengue (MYSA / CPRC KKM) ↗
+              </a>
+              <div class="header-toggles-cluster">
+                <!-- Theme Switcher -->
+                <div class="theme-switcher-wrapper">
+                  <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Theme" title="Tukar Tema (Cerah / Gelap)">
+                    <span class="theme-btn-option light-opt active" id="theme-opt-light">
+                      <span class="theme-icon">☀️</span> <span class="theme-label">Light</span>
+                    </span>
+                    <span class="theme-btn-option dark-opt" id="theme-opt-dark">
+                      <span class="theme-icon">🌙</span> <span class="theme-label">Dark</span>
+                    </span>
+                  </button>
+                </div>
+                <!-- Language Switcher -->
+                <div class="lang-switcher-wrapper">
+                  <button id="lang-toggle-btn" class="lang-toggle-btn" type="button" aria-label="Toggle Language" title="Tukar Bahasa (Bahasa Melayu / English)">
+                    <span class="lang-btn-option active" id="lang-opt-ms">
+                      <span class="lang-flag">🇲🇾</span> <span class="lang-label">BM</span>
+                    </span>
+                    <span class="lang-btn-option" id="lang-opt-en">
+                      <span class="lang-flag">🇬🇧</span> <span class="lang-label">EN</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <h1 class="main-title" id="lbl-main-title">Malaysia Dengue Count Dashboard</h1>
+            <p class="subtitle" id="lbl-subtitle">Bilangan Kes Harian & Mingguan Mengikut Minggu Epidemiologi (ME)</p>
+            <p class="header-note" id="lbl-header-note">Halaman Rasmi iDengue hanya melaporkan jumlah kes harian dan kumulatif. Halaman ini mengambil data yang dilaporkan oleh iDengue, dan memetakan tren kes harian.</p>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <!-- 1. EPIDEMIOLOGICAL WEEK -->
+          <div class="meta-card highlight">
+            <div class="meta-label" id="lbl-hdr-epid-week">MINGGU EPIDEMIOLOGI</div>
+            <div class="meta-value accent" id="hdr-epid-week">-</div>
+            <div class="meta-sub" id="hdr-epid-dates">-</div>
+          </div>
+          <!-- 2. IDENGUE REPORT DATE -->
+          <div class="meta-card">
+            <div class="meta-label" id="lbl-hdr-report-date">TARIKH LAPORAN IDENGUE</div>
+            <div class="meta-value" id="hdr-report-date">-</div>
+            <div class="meta-sub" id="hdr-cum-period">Kumulatif dari -</div>
+          </div>
+          <!-- 3. LAST UPDATED (WORKFLOW) -->
+          <div class="meta-card updated-card">
+            <div class="meta-label" id="lbl-hdr-last-updated">KEMASKINI TERAKHIR (WORKFLOW)</div>
+            <div class="meta-value accent-green" id="hdr-last-updated-date">-</div>
+            <div class="meta-sub" id="hdr-last-updated-time">Masa Ingestion: -</div>
+          </div>
+          <!-- 4. LAST AVAILABLE DATA IDENGUE -->
+          <div class="meta-card available-card">
+            <div class="meta-label" id="lbl-hdr-last-available">DATA TERAKHIR IDENGUE TERSEDIA</div>
+            <div class="meta-value accent-amber" id="hdr-last-available-date">-</div>
+            <div class="meta-sub" id="hdr-last-available-status">Status: -</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Top KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card danger-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-daily-title">KES HARIAN (MALAYSIA)</span>
+          <span class="kpi-icon">📊</span>
+        </div>
+        <div class="kpi-number" id="kpi-daily-total">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge" id="kpi-daily-badge">Hari Ini</span>
+          <span class="kpi-desc" id="lbl-kpi-daily-desc">Jumlah kes baharu dilaporkan</span>
+        </div>
+      </div>
+
+      <div class="kpi-card primary-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-cum-title">JUMLAH KES TERKUMPUL</span>
+          <span class="kpi-icon">📈</span>
+        </div>
+        <div class="kpi-number" id="kpi-cum-total">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge neutral">YTD 2026</span>
+          <span class="kpi-desc" id="kpi-cum-sub">Dari 4 Jan 2026</span>
+        </div>
+      </div>
+
+      <div class="kpi-card warning-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-top-title">NEGERI TERTINGGI (KUMULATIF)</span>
+          <span class="kpi-icon">🏆</span>
+        </div>
+        <div class="kpi-number text-truncate" id="kpi-top-state">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge high" id="kpi-top-cases">- kes</span>
+          <span class="kpi-desc" id="kpi-top-percent">- % daripada jumlah Malaysia</span>
+        </div>
+      </div>
+
+      <div class="kpi-card info-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-ir-title">KADAR INSIDEN KEBANGSAAN</span>
+          <span class="kpi-icon">👥</span>
+        </div>
+        <div class="kpi-number" id="kpi-national-ir">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge info" id="kpi-ir-badge">Per 100k</span>
+          <span class="kpi-desc" id="lbl-kpi-ir-desc">kes per 100k penduduk (YTD) • <a href="https://open.dosm.gov.my/" target="_blank" rel="noopener noreferrer" class="source-link">Sumber: DOSM ↗</a></span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls Bar -->
+    <section class="controls-bar">
+      <div class="controls-left">
+        <span class="ctrl-label" id="lbl-controls-title">📊 Dashboard Interaktif Denggi Kebangsaan & Negeri</span>
+      </div>
+
+      <div class="controls-right">
+        <button id="btn-export-csv" class="action-btn secondary">
+          <span id="lbl-btn-csv">📥 Muat Turun CSV</span>
+        </button>
+        <button id="btn-export-json" class="action-btn secondary">
+          <span id="lbl-btn-json">📦 Muat Turun JSON</span>
+        </button>
+        <button id="btn-print" class="action-btn primary" onclick="window.print()">
+          <span id="lbl-btn-print">🖨️ Cetak / PDF</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Graph Mode Switcher Bar -->
+    <section class="graph-toggle-bar">
+      <div class="toggle-group-wrapper">
+        <span class="toggle-label" id="lbl-graph-mode">MOD GRAF:</span>
+        <div class="toggle-btn-group" role="group">
+          <button id="btn-mode-total" class="toggle-pill active" onclick="setGraphMode('total')">
+            <span class="pill-icon">🇲🇾</span> <span id="lbl-mode-total">Jumlah Keseluruhan (Total)</span>
+          </button>
+          <button id="btn-mode-compare" class="toggle-pill" onclick="setGraphMode('comparison')">
+            <span class="pill-icon">📊</span> <span id="lbl-mode-compare">Perbandingan Antara Negeri (State Comparison)</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="single-state-wrapper" class="state-select-wrapper">
+        <label for="state-filter-select" class="ctrl-label" id="lbl-single-state">Penapis Negeri Tunggal:</label>
+        <select id="state-filter-select" class="custom-select">
+          <option value="MALAYSIA">Semua Negeri (MALAYSIA)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Multi-State Selection Toolbar (Active during Comparison Mode) -->
+    <section id="multi-state-filter-panel" class="multi-state-panel" style="display: none;">
+      <div class="multi-state-header">
+        <div class="multi-state-title-area">
+          <span class="multi-state-icon">🎯</span>
+          <div>
+            <div class="multi-state-title-row">
+              <span class="multi-state-heading" id="lbl-multi-state-heading">PILIH NEGERI UNTUK DIBANDINGKAN (MULTI-SELECTION):</span>
+              <span id="selected-states-count-badge" class="selection-count-badge">5 Negeri Dipilih</span>
+            </div>
+            <p class="multi-state-sub" id="lbl-multi-state-sub">Klik mana-mana negeri di bawah untuk memilih negeri yang ingin dibandingkan dalam graf dan carta ranking.</p>
+          </div>
+        </div>
+
+        <div class="multi-state-presets">
+          <span class="preset-label" id="lbl-quick-presets">Pilihan Pantas:</span>
+          <button type="button" class="preset-btn" id="btn-preset-top3" onclick="applyStatePreset('top3')">Top 3</button>
+          <button type="button" class="preset-btn" id="btn-preset-top5" onclick="applyStatePreset('top5')">Top 5</button>
+          <button type="button" class="preset-btn active" id="btn-preset-perak" onclick="applyStatePreset('perak')">Perak (±2)</button>
+          <button type="button" class="preset-btn" id="btn-preset-bot3" onclick="applyStatePreset('bot3')">Bottom 3</button>
+          <button type="button" class="preset-btn" id="btn-preset-bot5" onclick="applyStatePreset('bot5')">Bottom 5</button>
+          <button type="button" class="preset-btn" id="btn-preset-all" onclick="applyStatePreset('all')">Pilih Semua (15)</button>
+          <button type="button" class="preset-btn outline" id="btn-preset-clear" onclick="applyStatePreset('clear')">Reset (1)</button>
+        </div>
+      </div>
+
+      <div id="state-chips-container" class="state-chips-grid">
+        <!-- Generated dynamically in app.js -->
+      </div>
+    </section>
+
+    <!-- Visualizations Section (2x2 Grid) -->
+    <section class="charts-grid">
+      <!-- 1. Top-Left: NA / Unreleased Dates Column -->
+      <div class="chart-panel na-dates-panel" id="na-dates-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-na-panel-title">Tarikh N/A (Tiada Buletin)</h2>
+            <p class="panel-subtitle" id="lbl-na-panel-subtitle">Buletin rasmi tidak diterbitkan iDengue</p>
+          </div>
+          <span class="panel-tag warning" id="lbl-na-count-badge">Tarikh N/A</span>
+        </div>
+        <div class="na-dates-list" id="na-dates-container">
+          <!-- Populated dynamically in app.js -->
+        </div>
+        <div class="panel-card-footer" id="lbl-na-panel-note">
+          * Buletin rasmi iDengue tidak diterbitkan bagi tarikh-tarikh ini. Nilai dijana secara retrospektif daripada perbezaan kes kumulatif.
+        </div>
+      </div>
+
+      <!-- 2. Top-Right: Weekly Epid Total Cases Chart -->
+      <div class="chart-panel" id="weekly-chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="weekly-chart-title">Trend Mingguan (Minggu Epidemiologi)</h2>
+            <p class="panel-subtitle" id="weekly-chart-subtitle">Jumlah kes denggi mingguan berdasarkan Takwim Minggu Epid Malaysia</p>
+          </div>
+          <span class="panel-tag" id="weekly-chart-tag">JUMLAH KESELURUHAN</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="weeklyTrendChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-weekly-panel-note">
+          * Jumlah kes mingguan diselaraskan dengan Takwim Minggu Epidemiologi rasmi CPRC KKM.
+        </div>
+      </div>
+
+      <!-- 3. Bottom-Left: Daily Total Cases Chart -->
+      <div class="chart-panel" id="daily-chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="daily-chart-title">Trend Kes Harian</h2>
+            <p class="panel-subtitle" id="daily-chart-subtitle">Pergerakan kes denggi harian dari tarikh ke tarikh</p>
+          </div>
+          <span class="panel-tag" id="daily-chart-tag">JUMLAH KESELURUHAN</span>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="dailyTrendChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-daily-panel-note">
+          * Trajektori kes harian dilaporkan iDengue sepanjang sela 14 hari kalendar terkini.
+        </div>
+      </div>
+
+      <!-- 4. Bottom-Right: Daily Cases 14-Day Moving Average & Projection Chart -->
+      <div class="chart-panel" id="daily-ma-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="daily-ma-chart-title">Trend Purata Bergerak 14 Hari & Unjuran 7 Hari</h2>
+            <p class="panel-subtitle" id="daily-ma-chart-subtitle">7 hari sebelum berserta unjuran trajektori purata 14 hari bagi 7 hari seterusnya</p>
+          </div>
+          <div class="panel-controls-cluster">
+            <!-- Range Selection Toggle -->
+            <div class="bar-metric-toggle">
+              <button type="button" class="metric-btn active" id="btn-ma-range-7proj" onclick="setDailyMARange('7proj')">7H + 7H Unjuran</button>
+              <button type="button" class="metric-btn" id="btn-ma-range-30" onclick="setDailyMARange(30)">30 Hari</button>
+              <button type="button" class="metric-btn" id="btn-ma-range-all" onclick="setDailyMARange('all')">Semua</button>
+            </div>
+            <!-- Display Mode (Bar + MA vs Line + MA) -->
+            <div class="bar-metric-toggle" title="Tukar Format Paparan Graf">
+              <button type="button" class="metric-btn active" id="btn-ma-mode-combo" onclick="setDailyMAMode('combo')">Bar + Purata</button>
+              <button type="button" class="metric-btn" id="btn-ma-mode-line" onclick="setDailyMAMode('line')">Garis + Purata</button>
+            </div>
+            <span class="panel-tag" id="daily-ma-chart-tag">JUMLAH KESELURUHAN</span>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="dailyMovingAvgChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-daily-ma-note">
+          * Purata bergerak 14 hari (7 hari sebelum) berserta unjuran trajektori tren 7 hari seterusnya.
+        </div>
+      </div>
+
+      <!-- State Comparison Ranking Bar Chart (Full Width) -->
+      <div class="chart-panel full-width" id="state-breakdown-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-state-chart-title">Perbandingan Kes Antara 15 Negeri di Malaysia</h2>
+            <p class="panel-subtitle" id="lbl-state-chart-subtitle">Perbandingan langsung beban kes denggi mengikut setiap negeri (disusun mengikut jumlah kes)</p>
+          </div>
+          <div class="panel-controls-cluster">
+            <!-- Metric Toggle (Cumulative vs Daily vs Incidence Rate) -->
+            <div class="bar-metric-toggle">
+              <button class="metric-btn active" id="btn-metric-cum" onclick="setComparisonMetric('cumulative')">Kes Terkumpul</button>
+              <button class="metric-btn" id="btn-metric-daily" onclick="setComparisonMetric('daily')">Kes Harian</button>
+              <button class="metric-btn" id="btn-metric-ir" onclick="setComparisonMetric('ir')">Kadar Insiden (100k)</button>
+            </div>
+            <!-- Scale Toggle (Normal Linear vs Log Scale) -->
+            <div class="bar-metric-toggle" title="Tukar Skala X-Axis">
+              <button class="metric-btn active" id="btn-scale-linear" onclick="setComparisonScale('linear')">Skala Normal</button>
+              <button class="metric-btn" id="btn-scale-log" onclick="setComparisonScale('logarithmic')">Skala Log (10, 100...)</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Zoom & Truncation Controls -->
+        <div class="zoom-toolbar">
+          <div class="zoom-presets-group">
+            <span class="zoom-label" id="lbl-zoom-heading">🔍 Kawalan Zoom (Truncate X-Axis):</span>
+            <button type="button" class="zoom-btn active" id="btn-zoom-all" onclick="applyComparisonZoom('all')">Semua (0 - Maks)</button>
+            <button type="button" class="zoom-btn" id="btn-zoom-500" onclick="applyComparisonZoom(500)">0 - 500</button>
+            <button type="button" class="zoom-btn" id="btn-zoom-1500" onclick="applyComparisonZoom(1500)">0 - 1,500</button>
+            <button type="button" class="zoom-btn" id="btn-zoom-5000" onclick="applyComparisonZoom(5000)">0 - 5,000</button>
+            <button type="button" class="zoom-btn" id="btn-zoom-12000" onclick="applyComparisonZoom(12000)">0 - 12,000</button>
+          </div>
+          <div class="zoom-slider-container">
+            <label for="zoom-range-slider" class="zoom-slider-label">
+              <span id="lbl-zoom-max">Had Maks:</span> <strong id="zoom-range-display">Semua</strong>
+            </label>
+            <input type="range" id="zoom-range-slider" min="10" max="30000" step="10" value="30000" oninput="onZoomSliderChange(this.value)" />
+            <button type="button" class="zoom-reset-btn" id="btn-zoom-reset" onclick="applyComparisonZoom('all')" title="Reset Zoom ke Saiz Penuh">Reset</button>
+          </div>
+        </div>
+
+        <div class="chart-wrapper tall">
+          <canvas id="stateComparisonChart"></canvas>
+        </div>
+      </div>
+    </section>
+
+    <!-- State Comparison & Main Table Section -->
+    <section class="table-section">
+      <div class="table-panel">
+        <div class="panel-header">
+          <div>
+            <div class="panel-badge" id="lbl-table-badge">JADUAL UTAMA</div>
+            <h2 class="panel-title" id="lbl-table-title">Maklumat Denggi Terkini Mengikut Negeri</h2>
+            <p class="panel-subtitle" id="lbl-table-subtitle">
+              Disusun mengikut <strong>Jumlah Kes Terkumpul (Urutan Menurun / Highest on Top)</strong>
+            </p>
+          </div>
+
+          <div class="table-actions">
+            <div class="table-date-selector-wrapper">
+              <label for="table-date-select" class="table-date-label" id="lbl-table-date-select">📅 Tarikh Laporan:</label>
+              <div class="table-date-controls">
+                <button type="button" class="date-nav-btn" id="btn-date-prev" title="Hari Sebelumnya (A day before)" aria-label="Hari Sebelumnya">◀</button>
+                <select id="table-date-select" class="custom-select table-date-select">
+                  <!-- Options populated dynamically in app.js -->
+                </select>
+                <button type="button" class="date-nav-btn" id="btn-date-next" title="Hari Selepasnya (A day after)" aria-label="Hari Selepasnya">▶</button>
+              </div>
+            </div>
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="table-search" placeholder="Cari negeri (cth: Perak, Selangor)..." />
+            </div>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="custom-table" id="dengue-table">
+            <thead>
+              <tr>
+                <th class="col-rank">#</th>
+                <th class="col-state" onclick="sortTable('state')"><span id="th-col-state">NEGERI</span> <span class="sort-indicator" id="sort-state"></span></th>
+                <th class="col-daily" onclick="sortTable('daily')"><span id="th-col-daily">KES HARIAN</span> <span class="sort-indicator" id="sort-daily"></span></th>
+                <th class="col-cum" onclick="sortTable('cum')"><span id="th-col-cum">JUMLAH KES TERKUMPUL</span> <span class="sort-indicator active-desc" id="sort-cum">▼</span></th>
+                <th class="col-ir" onclick="sortTable('ir')"><span id="th-col-ir">KADAR INSIDEN (PER 100K)</span> <span class="sort-indicator" id="sort-ir"></span></th>
+                <th class="col-share"><span id="th-col-share">% SUMBANGAN</span></th>
+                <th class="col-bar"><span id="th-col-burden">BEBAN KES</span></th>
+              </tr>
+            </thead>
+            <tbody id="table-body">
+              <!-- Rows will be injected by JavaScript -->
+            </tbody>
+            <tfoot>
+              <tr class="total-row" id="table-total-row">
+                <td class="col-rank">★</td>
+                <td class="col-state"><strong id="tf-total-label">MALAYSIA (JUMLAH KESELURUHAN)</strong></td>
+                <td class="col-daily" id="tf-daily-total"><strong>-</strong></td>
+                <td class="col-cum" id="tf-cum-total"><strong>-</strong></td>
+                <td class="col-ir" id="tf-ir-total"><strong>-</strong></td>
+                <td class="col-share"><strong>100.0%</strong></td>
+                <td class="col-bar">
+                  <div class="full-bar"></div>
+                </td>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+
+        <div class="table-footer-note">
+          <div class="table-source-group">
+            <div id="lbl-table-source-note">* Sumber Kes: Bilik Gerakan Denggi Kebangsaan CPRC, Kementerian Kesihatan Malaysia (KKM) melalui portal iDengue MYSA.</div>
+            <div id="lbl-table-pop-source-note">* Sumber Anggaran Penduduk (Kadar Insiden): Jabatan Perangkaan Malaysia (DOSM) - <a href="https://open.dosm.gov.my/" target="_blank" rel="noopener noreferrer" class="source-link">OpenDOSM / Anggaran Penduduk Mengikut Negeri ↗</a>.</div>
+          </div>
+          <span id="scraped-timestamp-note">Dikemaskini secara automatik.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-left">
+        <strong>Malaysia Dengue Count Dashboard</strong>
+        <span id="lbl-footer-tagline">Automated Daily Ingestion & Epidemiological Pipeline</span>
+      </div>
+      <div class="footer-right">
+        <span><span id="lbl-footer-repo">Public Data Repository:</span> <a href="https://github.com/MohdAzmiSuliman/dailycaseden_iden" target="_blank">MohdAzmiSuliman/dailycaseden_iden</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Data Bundle with dynamic cache buster to prevent stale cache on live deployments -->
+  <script>
+    document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
+    document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');
+  </script>
+</body>
+</html>

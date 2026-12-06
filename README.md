@@ -1,6 +1,6 @@
 # 🦟 Malaysia Dengue Count Dashboard (iDengue Surveillance)
 
-🌐 **Live Dashboard:** **[https://MohdAzmiSuliman.github.io/dailycaseden_iden/](https://MohdAzmiSuliman.github.io/dailycaseden_iden/)**
+🌐 **Live Dashboard:** **[https://MohdAzmiSuliman.github.io/dailycaseden_iden/](https://MohdAzmiSuliman.github.io/dailycaseden_iden/)** *(auto-redirects to Daily Cases; switch between **Daily Cases** & **Hotspot Localities** from the top bar)*
 
 > Jump to: **[Part 1: For Readers (About This Site)](#for-readers)** · **[Part 2: For Myself (How I Built It / Vibe-Coding Notes)](#for-myself)**
 
@@ -29,6 +29,9 @@ The official Malaysian dengue portal, [iDengue](https://idengue.mysa.gov.my/inde
 - **Browse Historical Snapshots & Customize Your View**:
   - Step backward and forward day-by-day in the main surveillance table.
   - Switch seamlessly between **Bahasa Melayu (BM)** and **English (EN)**, and toggle between **Light** and **Dark** themes.
+- **Track Active Hotspot Localities (`.../hotspot/`)**:
+  - Dedicated sub-dashboard tracking iDengue's active **Hotspot Localities (`hotspotutama.php`)** across states — including outbreak start date (`Tarikh Mula Wabak`), outbreak duration (days), and derived daily infection velocity (`kadar_kes_per_hari`).
+  - Highlights long-running outbreaks (≥ 60 days critical threshold), longitudinal snapshot trends, duration vs. case scatter plots, and an automated **Portal Freshness Banner** showing whether MYSA's public `TARIKH KEMASKINI` lags behind the scrape date.
 
 ### 📊 Latest Archived Snapshot (21 Nov 2026 / ME 46)
 
@@ -86,15 +89,11 @@ This entire project — scraper, historical pipeline, frontend dashboard, and cl
 
 | File / Folder | Role |
 | :--- | :--- |
-| `scraper.py` | Pure stdlib Python scraper. Fetches iDengue HTML, extracts state & Malaysia totals, maps Malaysian Epidemiological Weeks (ME 2025–2026), resolves missing-day gaps retrospectively, enforces MYT (UTC+8) timestamps, updates CSV/JSON, and compiles `data.js`. |
-| `index.html` | Single-page dashboard markup with cache-busting headers, early theme/language initialization (`localStorage`), KPI cards, 2x2 chart grid, full-width 15-state bar chart, and date-navigable table. |
-| `style.css` | Theme variables (`[data-theme="light" \| "dark"]`), explicit CSS `grid-template-areas` for the strict 2x2 plot arrangement (collapsing to 1 column only below `768px`), and responsive card/control styling. |
-| `app.js` | All chart rendering (Chart.js 4.4.1), BM/EN `TRANSLATIONS` dictionary, `STATE_COLORS_LIGHT` & `STATE_COLORS_DARK` rank-alternating palettes, DOSM incidence rate calculator, 28-day trend regression for the 7-day 14D MA projection, and multi-state preset/chip logic. |
-| `data.js` | Auto-generated JS bundle (`window.IDENGUE_DATA`) so the dashboard loads with **zero CORS errors** on `file://`, `localhost`, and GitHub Pages. |
-| `data/latest.json` & `data/latest.csv` | Latest single-day snapshot. |
-| `data/historical_dengue_cases.csv` | Idempotent master time-series database (prevents duplicate rows for the same date; tags `data_source` as `idengue_official` or `retrospective_calculation`). |
-| `data/daily/YYYY-MM-DD.csv` | Archived individual daily CSV snapshots. |
-| `.github/workflows/daily_scrape.yml` | Twice-daily GitHub Actions cron workflow that runs `scraper.py` and auto-commits new data. |
+| `index.html` | Root GitHub Pages entrypoint that auto-redirects straight into `daily_cases/`. |
+| `shared/style.css` | Shared theme variables (`[data-theme="light" \| "dark"]`), subproject navigation tabs, strict 2x2 grid CSS (`grid-template-areas`), and hotspot severity badges. |
+| `daily_cases/` | **Subproject 1 (National & State Cases)**: Contains `index.html`, `app.js`, `scraper.py`, zero-CORS `data.js`, and `data/` (`daily/`, `historical_dengue_cases.csv`, `latest.csv`, `latest.json`). |
+| `hotspot/` | **Subproject 2 (Active Hotspot Localities)**: Contains `index.html`, `app.js`, pure stdlib `scraper.py` (`RobustTableParser` + `TARIKH KEMASKINI` portal freshness check), zero-CORS `data.js`, and `data/` (`daily/`, `hs_idengue_trend_master.csv`, `latest.csv`, `latest.json`). |
+| `.github/workflows/daily_scrape.yml` | 6×/day GitHub Actions cron workflow running both `daily_cases/scraper.py` and `hotspot/scraper.py` independently and committing updated datasets. |
 
 ### Key Implementation Details & Gotchas to Remember
 
@@ -118,10 +117,11 @@ This entire project — scraper, historical pipeline, frontend dashboard, and cl
 # 1. Sync latest automated data from GitHub
 git pull origin main
 
-# 2. Run scraper manually once (fetches live iDengue & rebuilds data/ + data.js)
-python scraper.py
+# 2. Run scrapers manually once (fetches live iDengue & rebuilds data/ + data.js)
+python daily_cases/scraper.py
+python hotspot/scraper.py
 
-# 3. Preview dashboard locally at http://localhost:8000
+# 3. Preview dashboard locally from repo root at http://localhost:8000
 python -m http.server 8000
 ```
 
@@ -137,7 +137,7 @@ python -m http.server 8000
     - `11 19 * * *` (**19:11 UTC / 3:11 AM MYT**)
     - *(Uses staggered odd minutes away from `:00`/`:15`/`:30`/`:45` and `00:xx UTC` to avoid GitHub runner queue drops/delays.)*
   - **Manual trigger**: Supported via `workflow_dispatch` in the GitHub Actions tab.
-  - **Commit behavior**: Only commits & pushes `data/` and `data.js` if `git diff --staged` detects new data.
+  - **Commit behavior**: Only commits & pushes `daily_cases/data/`, `daily_cases/data.js`, `hotspot/data/`, and `hotspot/data.js` if `git diff --staged` detects new data.
 - **GitHub Pages**:
   - Repository: `https://github.com/MohdAzmiSuliman/dailycaseden_iden`
   - Configured under **Settings → Pages → Deploy from a branch (`main`, `/ (root)`)**.

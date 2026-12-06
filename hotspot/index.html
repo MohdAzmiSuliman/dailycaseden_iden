@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Malaysia Dengue Hotspot Dashboard</title>
+  <meta name="description" content="Malaysia Active Dengue Hotspot Localities Dashboard - Senarai Lokaliti Hotspot Denggi Malaysia, bersumberkan iDengue (MYSA / CPRC KKM)." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+  <meta http-equiv="Pragma" content="no-cache" />
+  <meta http-equiv="Expires" content="0" />
+  <link rel="stylesheet" href="../shared/style.css?v=20261206_hotspot_v2" />
+  <script>
+    (function() {
+      const savedTheme = localStorage.getItem('idengue_theme') || 'light';
+      document.documentElement.setAttribute('data-theme', savedTheme);
+      const savedLang = localStorage.getItem('idengue_lang') || 'ms';
+      document.documentElement.setAttribute('data-lang', savedLang);
+    })();
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+</head>
+<body>
+  <div class="dashboard-wrapper">
+    <!-- Header -->
+    <header class="app-header">
+      <div class="header-content">
+        <div class="brand-area">
+          <div class="brand-icon">🔥</div>
+          <div class="brand-text-container">
+            <nav class="subproject-nav" aria-label="Dashboard Modules">
+              <a href="../daily_cases/" class="subproject-nav-link" id="nav-daily-cases">📊 Kes Harian</a>
+              <a href="../hotspot/" class="subproject-nav-link hotspot-active" id="nav-hotspot">🔥 Lokaliti Hotspot</a>
+            </nav>
+            <div class="badge-row">
+              <span class="live-pill"><span class="pulse-dot"></span> <span id="lbl-live-badge">PENGAWASAN HOTSPOT</span></span>
+              <a href="https://idengue.mysa.gov.my/hotspotutama.php" target="_blank" rel="noopener noreferrer" class="source-tag source-link" id="lbl-source-link">
+                Sumber: iDengue Hotspot (MYSA / CPRC KKM) ↗
+              </a>
+              <div class="header-toggles-cluster">
+                <div class="theme-switcher-wrapper">
+                  <button id="theme-toggle-btn" class="theme-toggle-btn" type="button" aria-label="Toggle Light/Dark Theme" title="Tukar Tema (Cerah / Gelap)">
+                    <span class="theme-btn-option light-opt active" id="theme-opt-light">
+                      <span class="theme-icon">☀️</span> <span class="theme-label">Light</span>
+                    </span>
+                    <span class="theme-btn-option dark-opt" id="theme-opt-dark">
+                      <span class="theme-icon">🌙</span> <span class="theme-label">Dark</span>
+                    </span>
+                  </button>
+                </div>
+                <div class="lang-switcher-wrapper">
+                  <button id="lang-toggle-btn" class="lang-toggle-btn" type="button" aria-label="Toggle Language" title="Tukar Bahasa (Bahasa Melayu / English)">
+                    <span class="lang-btn-option active" id="lang-opt-ms">
+                      <span class="lang-flag">🇲🇾</span> <span class="lang-label">BM</span>
+                    </span>
+                    <span class="lang-btn-option" id="lang-opt-en">
+                      <span class="lang-flag">🇬🇧</span> <span class="lang-label">EN</span>
+                    </span>
+                  </button>
+                </div>
+              </div>
+            </div>
+            <h1 class="main-title" id="lbl-main-title">Malaysia Dengue Hotspot Dashboard</h1>
+            <p class="subtitle" id="lbl-subtitle">Pemantauan Lokaliti Wabak Hotspot Aktif, Tempoh &amp; Kadar Jangkitan Harian</p>
+            <p class="header-note" id="lbl-header-note">Menjejak lokaliti wabak hotspot aktif daripada portal rasmi iDengue (hotspotutama.php) beserta rekod sejarah dan sela kemaskini portal.</p>
+          </div>
+        </div>
+
+        <div class="header-meta">
+          <div class="meta-card highlight">
+            <div class="meta-label" id="lbl-hdr-snapshot">TARIKH SNAPSHOT</div>
+            <div class="meta-value accent" id="hdr-snapshot-date">-</div>
+            <div class="meta-sub" id="hdr-snapshot-count">-</div>
+          </div>
+          <div class="meta-card">
+            <div class="meta-label" id="lbl-hdr-portal">TARIKH KEMASKINI PORTAL</div>
+            <div class="meta-value" id="hdr-portal-date">-</div>
+            <div class="meta-sub" id="hdr-portal-lag">-</div>
+          </div>
+          <div class="meta-card updated-card">
+            <div class="meta-label" id="lbl-hdr-states">NEGERI TERLIBAT</div>
+            <div class="meta-value accent-green" id="hdr-active-states">-</div>
+            <div class="meta-sub" id="hdr-total-dates">-</div>
+          </div>
+          <div class="meta-card available-card">
+            <div class="meta-label" id="lbl-hdr-scraped">INGESTION TERAKHIR</div>
+            <div class="meta-value accent-amber" id="hdr-scraped-time">-</div>
+            <div class="meta-sub" id="hdr-scraped-tz">Waktu Malaysia (MYT / UTC+8)</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Portal Freshness / Lag Notice -->
+    <div class="portal-freshness-banner warning" id="portal-freshness-banner">
+      <div id="portal-freshness-text">Menyemak status kemaskini portal MYSA iDengue...</div>
+    </div>
+
+    <!-- Top KPI Cards -->
+    <section class="kpi-grid">
+      <div class="kpi-card danger-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-count-title">LOKALITI HOTSPOT AKTIF</span>
+          <span class="kpi-icon">🔥</span>
+        </div>
+        <div class="kpi-number" id="kpi-hotspot-count">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge" id="kpi-count-badge">Aktif</span>
+          <span class="kpi-desc" id="kpi-count-delta">-</span>
+        </div>
+      </div>
+
+      <div class="kpi-card primary-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-cases-title">JUMLAH KES DI HOTSPOT</span>
+          <span class="kpi-icon">🧬</span>
+        </div>
+        <div class="kpi-number" id="kpi-total-cases">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge neutral" id="kpi-cases-badge">Kumulatif</span>
+          <span class="kpi-desc" id="lbl-kpi-cases-desc">Kes terkumpul dalam lokaliti aktif</span>
+        </div>
+      </div>
+
+      <div class="kpi-card warning-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-dur-title">TEMPOH WABAK TERTINGGI</span>
+          <span class="kpi-icon">⏳</span>
+        </div>
+        <div class="kpi-number" id="kpi-max-dur">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge high" id="kpi-max-dur-state">-</span>
+          <span class="kpi-desc" id="kpi-max-dur-loc">-</span>
+        </div>
+      </div>
+
+      <div class="kpi-card info-tint">
+        <div class="kpi-header">
+          <span class="kpi-title" id="lbl-kpi-vel-title">KADAR JANGKITAN TERTINGGI</span>
+          <span class="kpi-icon">⚡</span>
+        </div>
+        <div class="kpi-number" id="kpi-max-vel">-</div>
+        <div class="kpi-footer">
+          <span class="kpi-badge info" id="kpi-vel-badge">Kes / Hari</span>
+          <span class="kpi-desc" id="kpi-vel-loc">-</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Controls Bar -->
+    <section class="controls-bar">
+      <div class="controls-left">
+        <span class="ctrl-label" id="lbl-snapshot-select">📅 Tarikh Snapshot:</span>
+        <div class="table-date-controls">
+          <button type="button" id="btn-snap-prev" class="date-nav-btn" title="Snapshot Sebelumnya">◀</button>
+          <select id="snapshot-date-select" class="custom-select table-date-select"></select>
+          <button type="button" id="btn-snap-next" class="date-step-btn date-nav-btn" title="Snapshot Seterusnya">▶</button>
+        </div>
+      </div>
+
+      <div class="controls-right">
+        <button id="btn-dl-snapshot-csv" class="action-btn secondary" type="button" title="Download Snapshot CSV">
+          <span id="lbl-btn-snap-csv">📥 CSV Terkini</span>
+        </button>
+        <button id="btn-dl-master-csv" class="action-btn secondary" type="button" title="Download Master Trend CSV">
+          <span id="lbl-btn-master-csv">🗄️ CSV Master</span>
+        </button>
+        <button id="btn-dl-json" class="action-btn secondary" type="button" title="Download JSON">
+          <span id="lbl-btn-json">📦 JSON</span>
+        </button>
+        <button id="btn-print" class="action-btn primary" type="button" title="Print / Save PDF" onclick="window.print()">
+          <span id="lbl-btn-print">🖨️ Cetak / PDF</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- Graph & State Mode Switcher Bar -->
+    <section class="graph-toggle-bar">
+      <div class="toggle-group-wrapper">
+        <span class="toggle-label" id="lbl-state-mode">MOD PAPARAN NEGERI:</span>
+        <div class="toggle-btn-group" role="group">
+          <button type="button" id="btn-mode-single" class="toggle-pill active" onclick="setStateMode('single')">
+            <span class="pill-icon">🎯</span> <span id="lbl-mode-single">Semua / Negeri Tunggal</span>
+          </button>
+          <button type="button" id="btn-mode-compare" class="toggle-pill" onclick="setStateMode('comparison')">
+            <span class="pill-icon">📊</span> <span id="lbl-mode-compare">Bandingkan Negeri (Multi-State)</span>
+          </button>
+        </div>
+      </div>
+
+      <div id="single-state-wrapper" class="state-select-wrapper">
+        <label for="hotspot-state-filter" class="ctrl-label" id="lbl-state-filter">Penapis Negeri:</label>
+        <select id="hotspot-state-filter" class="custom-select">
+          <option value="ALL">Semua Negeri (MALAYSIA)</option>
+        </select>
+      </div>
+    </section>
+
+    <!-- Single-State Quick Filter Strip -->
+    <section id="single-state-chips-strip" class="hotspot-quick-strip">
+      <!-- Generated dynamically in hotspot/app.js -->
+    </section>
+
+    <!-- Multi-State Comparison Selection Panel -->
+    <section id="multi-state-filter-panel" class="multi-state-panel" style="display: none;">
+      <div class="multi-state-header">
+        <div class="multi-state-title-area">
+          <span class="multi-state-icon">🎯</span>
+          <div>
+            <div class="multi-state-title-row">
+              <span class="multi-state-heading" id="lbl-multi-heading">PILIH NEGERI HOTSPOT UNTUK DIBANDINGKAN:</span>
+              <span id="selected-states-count-badge" class="selection-count-badge">0 Negeri Dipilih</span>
+            </div>
+            <p class="multi-state-sub" id="lbl-multi-sub">Klik mana-mana negeri di bawah untuk membandingkan beban hotspot dan tren masa antara negeri.</p>
+          </div>
+        </div>
+
+        <div class="multi-state-presets">
+          <span class="preset-label" id="lbl-quick-presets">Pilihan Pantas:</span>
+          <button type="button" class="preset-btn" id="btn-preset-top3" onclick="applyHotspotPreset('top3')">Top 3</button>
+          <button type="button" class="preset-btn" id="btn-preset-klang" onclick="applyHotspotPreset('klang')">Lembah Klang</button>
+          <button type="button" class="preset-btn active" id="btn-preset-perak" onclick="applyHotspotPreset('perak')">Fokus Perak</button>
+          <button type="button" class="preset-btn" id="btn-preset-all" onclick="applyHotspotPreset('all')">Pilih Semua</button>
+          <button type="button" class="preset-btn outline" id="btn-preset-clear" onclick="applyHotspotPreset('clear')">Reset (1)</button>
+        </div>
+      </div>
+
+      <div id="multi-state-chips-container" class="state-chips-grid">
+        <!-- Generated dynamically in hotspot/app.js -->
+      </div>
+    </section>
+
+    <!-- Clickable State Summary Strip -->
+    <section id="hotspot-state-cards-grid" class="hotspot-state-cards-grid">
+      <!-- Generated dynamically in hotspot/app.js -->
+    </section>
+
+    <!-- 2x2 Hotspot Analytics Charts Grid -->
+    <section class="hotspot-charts-grid">
+      <!-- Chart 1: Context-Aware (Hotspots by State OR Cases by Locality when single state selected) -->
+      <div class="chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-chart-state-title">Bilangan Lokaliti Hotspot Mengikut Negeri</h2>
+            <p class="panel-subtitle" id="lbl-chart-state-sub">Taburan beban hotspot aktif &amp; jumlah kes mengikut negeri</p>
+          </div>
+          <div class="bar-metric-toggle" title="Tukar Skala Paksi-X">
+            <button type="button" class="metric-btn" id="btn-c1-scale-linear" onclick="setChart1Scale('linear')">Skala Normal</button>
+            <button type="button" class="metric-btn active" id="btn-c1-scale-log" onclick="setChart1Scale('logarithmic')">Skala Log</button>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="hotspotStateChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-chart-state-note">
+          * Apabila negeri tunggal dipilih, graf ini bertukar automatik memaparkan pecahan kes mengikut lokaliti dalam negeri tersebut.
+        </div>
+      </div>
+
+      <!-- Chart 2: Top 10 Longest Duration Hotspots -->
+      <div class="chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-chart-dur-title">10 Lokaliti Wabak Paling Lama (Tempoh Hari)</h2>
+            <p class="panel-subtitle" id="lbl-chart-dur-sub">Merah: Kritikal (&ge;60 hari) · Jingga: Tinggi (45–59 hari) · Biru: Aktif (&lt;45 hari)</p>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="hotspotDurationChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-chart-dur-note">
+          * Lokaliti dengan tempoh &ge;60 hari memerlukan pemantauan berterusan dan semburan berkala.
+        </div>
+      </div>
+
+      <!-- Chart 3: Longitudinal Trend (Dual Total OR Multi-State Lines in Comparison Mode) -->
+      <div class="chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-chart-trend-title">Tren Sejarah Snapshot Hotspot</h2>
+            <p class="panel-subtitle" id="lbl-chart-trend-sub">Perubahan bilangan lokaliti aktif dan jumlah kes merentas tarikh arkib</p>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="hotspotTrendChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-chart-trend-note">
+          * Merangkumi rekod sejarah terdahulu (2026-09-01, 2026-10-28) serta tangkapan automatik harian.
+        </div>
+      </div>
+
+      <!-- Chart 4: Duration vs Cumulative Cases Scatter -->
+      <div class="chart-panel">
+        <div class="panel-header">
+          <div>
+            <h2 class="panel-title" id="lbl-chart-scatter-title">Taburan Tempoh Wabak vs. Jumlah Kes</h2>
+            <p class="panel-subtitle" id="lbl-chart-scatter-sub">Mengenal pasti lokaliti berkeamatan tinggi (kes tinggi dalam tempoh singkat) vs kronik</p>
+          </div>
+        </div>
+        <div class="chart-wrapper">
+          <canvas id="hotspotScatterChart"></canvas>
+        </div>
+        <div class="panel-card-footer" id="lbl-chart-scatter-note">
+          * Paksi-X: Tempoh Wabak (hari) · Paksi-Y: Kumulatif Kes. Sentuh titik untuk butiran lokaliti.
+        </div>
+      </div>
+    </section>
+
+    <!-- Hotspot Localities Detailed Table -->
+    <section class="table-section">
+      <div class="table-panel">
+        <div class="panel-header">
+          <div>
+            <div class="panel-badge" id="lbl-table-badge">SENARAI LOKALITI HOTSPOT</div>
+            <h2 class="panel-title" id="lbl-table-title">Senarai Lengkap Lokaliti Wabak Aktif</h2>
+            <p class="panel-subtitle" id="lbl-table-subtitle">Klik tajuk lajur untuk menyusun mengikut kes, tempoh wabak, atau kadar jangkitan harian</p>
+          </div>
+          <div class="filter-pills-row">
+            <button type="button" class="preset-btn active" id="sev-filter-all" onclick="setSeverityFilter('all')">Semua</button>
+            <button type="button" class="preset-btn" id="sev-filter-critical" onclick="setSeverityFilter('critical')">Kritikal (&ge;60 Hari)</button>
+            <button type="button" class="preset-btn" id="sev-filter-velocity" onclick="setSeverityFilter('velocity')">Kadar Tinggi (&ge;0.8/hari)</button>
+            <div class="search-box">
+              <span class="search-icon">🔍</span>
+              <input type="text" id="hotspot-search" placeholder="Cari lokaliti atau negeri (cth: Tapah, Perak)..." />
+            </div>
+          </div>
+        </div>
+
+        <div class="table-responsive">
+          <table class="custom-table" id="hotspot-table">
+            <thead>
+              <tr>
+                <th class="col-rank" id="th-rank">#</th>
+                <th class="col-state th-sortable" onclick="setSortColumn('negeri')" id="th-state">NEGERI ⇅</th>
+                <th class="th-sortable" onclick="setSortColumn('lokali_wabak')" id="th-locality">LOKALITI WABAK ⇅</th>
+                <th class="col-num th-sortable" onclick="setSortColumn('kumulatif_kes')" id="th-cases">KUMULATIF KES ⇅</th>
+                <th class="col-num th-sortable" onclick="setSortColumn('tarikh_mula_wabak')" id="th-start">TARIKH MULA ⇅</th>
+                <th class="col-num th-sortable" onclick="setSortColumn('tempoh_wabak')" id="th-duration">TEMPOH (HARI) ⇅</th>
+                <th class="col-num th-sortable" onclick="setSortColumn('kadar_kes_per_hari')" id="th-velocity">KES / HARI ⇅</th>
+                <th id="th-status">STATUS</th>
+              </tr>
+            </thead>
+            <tbody id="hotspot-table-body">
+              <tr><td colspan="8" style="text-align:center; padding: 32px;">Memuatkan data hotspot...</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="table-footer-note">
+          <div>
+            <span id="lbl-table-source-note">* Sumber rasmi: Senarai Lokaliti Hotspot portal <a href="https://idengue.mysa.gov.my/hotspotutama.php" target="_blank" rel="noopener noreferrer" class="source-link">iDengue MYSA ↗</a>.</span>
+            <br />
+            <span id="lbl-table-caveat">* Nota Teknikal: Portal awam MYSA berkemungkinan terlewat 1 hari atau memaparkan rekod beku berbanding daftar dalaman e-Dengue PKD/KKM.</span>
+          </div>
+          <span id="hotspot-count-summary">-</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <div class="footer-left">
+        <strong>Malaysia Dengue Hotspot Dashboard</strong>
+        <span id="lbl-footer-tagline">Automated Hotspot Locality Surveillance &amp; Longitudinal Archive</span>
+      </div>
+      <div class="footer-right">
+        <span><span id="lbl-footer-repo">Public Data Repository:</span> <a href="https://github.com/MohdAzmiSuliman/dailycaseden_iden" target="_blank">MohdAzmiSuliman/dailycaseden_iden</a></span>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    document.write('<script src="data.js?v=' + Date.now() + '"><\/script>');
+    document.write('<script src="app.js?v=' + Date.now() + '"><\/script>');
+  </script>
+</body>
+</html>

@@ -52,6 +52,8 @@ function getIncidenceRate(cases, stateName) {
 // Translations Dictionary (Bahasa Melayu & English)
 const TRANSLATIONS = {
   ms: {
+    nav_daily_cases: '📊 Kes Harian',
+    nav_hotspot: '🔥 Lokaliti Hotspot',
     live_badge: 'PENGAWASAN LANGSUNG',
     source_link: 'Sumber: iDengue (MYSA / CPRC KKM) ↗',
     main_title: 'Malaysia Dengue Count Dashboard',
@@ -163,6 +165,8 @@ const TRANSLATIONS = {
     footer_repo: 'Public Data Repository:'
   },
   en: {
+    nav_daily_cases: '📊 Daily Cases',
+    nav_hotspot: '🔥 Hotspot Localities',
     live_badge: 'LIVE SURVEILLANCE',
     source_link: 'Source: iDengue (MYSA / CPRC MOH) ↗',
     main_title: 'Malaysia Dengue Count Dashboard',
@@ -400,6 +404,8 @@ function applyStaticTranslations() {
     if (el) el.innerHTML = html;
   };
 
+  setTxt('nav-daily-cases', t.nav_daily_cases);
+  setTxt('nav-hotspot', t.nav_hotspot);
   setTxt('lbl-live-badge', t.live_badge);
   setTxt('lbl-source-link', t.source_link);
   setTxt('lbl-main-title', t.main_title);
