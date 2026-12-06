@@ -128,7 +128,14 @@ python -m http.server 8000
 ### Automation & Deployment Setup (GitHub Actions + Pages)
 
 - **Workflow**: `.github/workflows/daily_scrape.yml`
-  - **Schedule**: `cron: '15 0,5 * * *'` (runs twice daily at **00:15 UTC / 8:15 AM MYT** and **05:15 UTC / 1:15 PM MYT**, offset to `:15` to avoid GitHub runner top-of-the-hour queues).
+  - **Schedule (6 off-peak daily slots)**:
+    - `23 1 * * *` (**01:23 UTC / 9:23 AM MYT**)
+    - `41 4 * * *` (**04:41 UTC / 12:41 PM MYT**)
+    - `19 7 * * *` (**07:19 UTC / 3:19 PM MYT**)
+    - `53 9 * * *` (**09:53 UTC / 5:53 PM MYT**)
+    - `37 13 * * *` (**13:37 UTC / 9:37 PM MYT**)
+    - `11 19 * * *` (**19:11 UTC / 3:11 AM MYT**)
+    - *(Uses staggered odd minutes away from `:00`/`:15`/`:30`/`:45` and `00:xx UTC` to avoid GitHub runner queue drops/delays.)*
   - **Manual trigger**: Supported via `workflow_dispatch` in the GitHub Actions tab.
   - **Commit behavior**: Only commits & pushes `data/` and `data.js` if `git diff --staged` detects new data.
 - **GitHub Pages**:
