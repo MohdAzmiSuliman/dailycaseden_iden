@@ -11,7 +11,7 @@ window.IDENGUE_DATA = {
     "cumulative_start_raw": "31 DEC 2023",
     "cumulative_end_date": "2026-12-22",
     "cumulative_end_raw": "22 Dec 2026",
-    "scraped_at": "2026-12-23T04:00:03.011223+08:00",
+    "scraped_at": "2026-12-23T07:48:28.333832+08:00",
     "states": [
       {
         "state": "SELANGOR",
@@ -12556,7 +12556,7 @@ window.IDENGUE_DATA = {
       "epid_week_label": "ME 51/2026 (20/12 - 26/12)",
       "cumulative_start_date": "2023-12-31",
       "cumulative_end_date": "2026-12-22",
-      "scraped_at": "2026-12-23T04:00:03.011223+08:00",
+      "scraped_at": "2026-12-23T07:48:28.333832+08:00",
       "states": [
         {
           "state": "SELANGOR",
