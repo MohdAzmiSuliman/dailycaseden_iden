@@ -2,7 +2,7 @@
 window.IDENGUE_HOTSPOTS = {
   "latest": {
     "snapshot_date": "2026-12-25",
-    "scraped_at": "2026-12-25T00:52:38.031756+08:00",
+    "scraped_at": "2026-12-25T03:39:13.083757+08:00",
     "portal_updated_date": "2026-12-24",
     "portal_updated_raw": "24 Dec 2026",
     "portal_lag_days": 1,
@@ -77,7 +77,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 77,
         "kadar_kes_per_hari": 0.18,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -87,7 +87,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 62,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -97,7 +97,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "21",
         "tempoh_wabak": 55,
         "kadar_kes_per_hari": 0.38,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -107,7 +107,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 52,
         "kadar_kes_per_hari": 0.25,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -117,7 +117,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "26",
         "tempoh_wabak": 48,
         "kadar_kes_per_hari": 0.54,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -127,7 +127,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "45",
         "tempoh_wabak": 43,
         "kadar_kes_per_hari": 1.05,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -137,7 +137,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.37,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -147,7 +147,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 33,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -157,7 +157,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "22",
         "tempoh_wabak": 54,
         "kadar_kes_per_hari": 0.41,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -167,7 +167,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "28",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.67,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -177,7 +177,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "30",
         "tempoh_wabak": 31,
         "kadar_kes_per_hari": 0.97,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -187,7 +187,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "35",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.9,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -197,7 +197,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "20",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.57,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -207,7 +207,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 41,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -217,7 +217,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "59",
         "tempoh_wabak": 135,
         "kadar_kes_per_hari": 0.44,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -227,7 +227,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "107",
         "tempoh_wabak": 92,
         "kadar_kes_per_hari": 1.16,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -237,7 +237,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "20",
         "tempoh_wabak": 71,
         "kadar_kes_per_hari": 0.28,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -247,7 +247,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "22",
         "tempoh_wabak": 70,
         "kadar_kes_per_hari": 0.31,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -257,7 +257,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "32",
         "tempoh_wabak": 67,
         "kadar_kes_per_hari": 0.48,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -267,7 +267,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 66,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -277,7 +277,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 55,
         "kadar_kes_per_hari": 0.33,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -287,7 +287,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 47,
         "kadar_kes_per_hari": 0.3,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -297,7 +297,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "15",
         "tempoh_wabak": 47,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -307,7 +307,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.36,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -317,7 +317,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "12",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.27,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -327,7 +327,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 44,
         "kadar_kes_per_hari": 0.36,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -337,7 +337,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 44,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -347,7 +347,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "19",
         "tempoh_wabak": 43,
         "kadar_kes_per_hari": 0.44,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -357,7 +357,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.33,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -367,7 +367,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 41,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -377,7 +377,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "9",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -387,7 +387,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "40",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 1.0,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -397,7 +397,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.45,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -407,7 +407,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "12",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.31,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -417,7 +417,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.34,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -427,7 +427,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "15",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.39,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -437,7 +437,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -447,7 +447,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "19",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.5,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -457,7 +457,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.19,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -467,7 +467,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -477,7 +477,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -487,7 +487,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.14,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -497,7 +497,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "9",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -507,7 +507,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.24,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -517,7 +517,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.21,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -527,7 +527,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 33,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -537,7 +537,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "21",
         "tempoh_wabak": 32,
         "kadar_kes_per_hari": 0.66,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -547,7 +547,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 31,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -557,7 +557,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "17",
         "tempoh_wabak": 60,
         "kadar_kes_per_hari": 0.28,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -567,7 +567,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "68",
         "tempoh_wabak": 60,
         "kadar_kes_per_hari": 1.13,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -577,7 +577,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 56,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -587,7 +587,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 54,
         "kadar_kes_per_hari": 0.2,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -597,7 +597,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 50,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -607,7 +607,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 48,
         "kadar_kes_per_hari": 0.38,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -617,7 +617,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 46,
         "kadar_kes_per_hari": 0.35,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -627,7 +627,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -637,7 +637,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -647,7 +647,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "32",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.8,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -657,7 +657,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.21,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -667,7 +667,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -677,7 +677,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -687,7 +687,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "39",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 1.11,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -697,7 +697,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       }
     ]
   },
@@ -14985,7 +14985,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 77,
         "kadar_kes_per_hari": 0.18,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -14995,7 +14995,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 62,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15005,7 +15005,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "21",
         "tempoh_wabak": 55,
         "kadar_kes_per_hari": 0.38,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15015,7 +15015,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 52,
         "kadar_kes_per_hari": 0.25,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15025,7 +15025,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "26",
         "tempoh_wabak": 48,
         "kadar_kes_per_hari": 0.54,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15035,7 +15035,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "45",
         "tempoh_wabak": 43,
         "kadar_kes_per_hari": 1.05,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15045,7 +15045,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.37,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15055,7 +15055,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 33,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15065,7 +15065,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "22",
         "tempoh_wabak": 54,
         "kadar_kes_per_hari": 0.41,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15075,7 +15075,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "28",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.67,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15085,7 +15085,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "30",
         "tempoh_wabak": 31,
         "kadar_kes_per_hari": 0.97,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15095,7 +15095,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "35",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.9,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15105,7 +15105,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "20",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.57,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15115,7 +15115,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 41,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15125,7 +15125,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "59",
         "tempoh_wabak": 135,
         "kadar_kes_per_hari": 0.44,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15135,7 +15135,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "107",
         "tempoh_wabak": 92,
         "kadar_kes_per_hari": 1.16,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15145,7 +15145,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "20",
         "tempoh_wabak": 71,
         "kadar_kes_per_hari": 0.28,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15155,7 +15155,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "22",
         "tempoh_wabak": 70,
         "kadar_kes_per_hari": 0.31,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15165,7 +15165,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "32",
         "tempoh_wabak": 67,
         "kadar_kes_per_hari": 0.48,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15175,7 +15175,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 66,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15185,7 +15185,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 55,
         "kadar_kes_per_hari": 0.33,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15195,7 +15195,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 47,
         "kadar_kes_per_hari": 0.3,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15205,7 +15205,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "15",
         "tempoh_wabak": 47,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15215,7 +15215,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.36,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15225,7 +15225,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "12",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.27,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15235,7 +15235,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 44,
         "kadar_kes_per_hari": 0.36,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15245,7 +15245,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 44,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15255,7 +15255,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "19",
         "tempoh_wabak": 43,
         "kadar_kes_per_hari": 0.44,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15265,7 +15265,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "14",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.33,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15275,7 +15275,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 41,
         "kadar_kes_per_hari": 0.32,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15285,7 +15285,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "9",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15295,7 +15295,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "40",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 1.0,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15305,7 +15305,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.45,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15315,7 +15315,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "12",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.31,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15325,7 +15325,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.34,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15335,7 +15335,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "15",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.39,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15345,7 +15345,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15355,7 +15355,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "19",
         "tempoh_wabak": 38,
         "kadar_kes_per_hari": 0.5,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15365,7 +15365,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.19,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15375,7 +15375,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15385,7 +15385,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15395,7 +15395,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.14,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15405,7 +15405,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "9",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15415,7 +15415,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.24,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15425,7 +15425,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.21,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15435,7 +15435,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "5",
         "tempoh_wabak": 33,
         "kadar_kes_per_hari": 0.15,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15445,7 +15445,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "21",
         "tempoh_wabak": 32,
         "kadar_kes_per_hari": 0.66,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15455,7 +15455,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "7",
         "tempoh_wabak": 31,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15465,7 +15465,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "17",
         "tempoh_wabak": 60,
         "kadar_kes_per_hari": 0.28,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15475,7 +15475,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "68",
         "tempoh_wabak": 60,
         "kadar_kes_per_hari": 1.13,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15485,7 +15485,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 56,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15495,7 +15495,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 54,
         "kadar_kes_per_hari": 0.2,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15505,7 +15505,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "13",
         "tempoh_wabak": 50,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15515,7 +15515,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "18",
         "tempoh_wabak": 48,
         "kadar_kes_per_hari": 0.38,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15525,7 +15525,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "16",
         "tempoh_wabak": 46,
         "kadar_kes_per_hari": 0.35,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15535,7 +15535,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 45,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15545,7 +15545,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "11",
         "tempoh_wabak": 42,
         "kadar_kes_per_hari": 0.26,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15555,7 +15555,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "32",
         "tempoh_wabak": 40,
         "kadar_kes_per_hari": 0.8,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15565,7 +15565,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 39,
         "kadar_kes_per_hari": 0.21,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15575,7 +15575,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 37,
         "kadar_kes_per_hari": 0.22,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15585,7 +15585,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "8",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 0.23,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15595,7 +15595,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "39",
         "tempoh_wabak": 35,
         "kadar_kes_per_hari": 1.11,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       },
       {
         "tarikh_snapshot": "2026-12-25",
@@ -15605,7 +15605,7 @@ window.IDENGUE_HOTSPOTS = {
         "tarikh_mula_wabak": "10",
         "tempoh_wabak": 34,
         "kadar_kes_per_hari": 0.29,
-        "timestamp_snapshot": "2026-12-25 00:52:38"
+        "timestamp_snapshot": "2026-12-25 03:39:13"
       }
     ]
   }
