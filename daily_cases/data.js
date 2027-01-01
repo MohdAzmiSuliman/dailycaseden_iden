@@ -11,7 +11,7 @@ window.IDENGUE_DATA = {
     "cumulative_start_raw": "31 DEC 2023",
     "cumulative_end_date": "2027-01-01",
     "cumulative_end_raw": "01 Jan 2027",
-    "scraped_at": "2027-01-02T01:46:09.166946+08:00",
+    "scraped_at": "2027-01-02T04:59:24.025902+08:00",
     "states": [
       {
         "state": "JOHOR",
@@ -13656,7 +13656,7 @@ window.IDENGUE_DATA = {
       "epid_week_label": "ME 52/2026 (27/12 - 02/01)",
       "cumulative_start_date": "2023-12-31",
       "cumulative_end_date": "2027-01-01",
-      "scraped_at": "2027-01-02T01:46:09.166946+08:00",
+      "scraped_at": "2027-01-02T04:59:24.025902+08:00",
       "states": [
         {
           "state": "JOHOR",
